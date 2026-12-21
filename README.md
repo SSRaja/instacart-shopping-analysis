@@ -36,7 +36,7 @@ The data can't say why. Habit (people start with the staples they know they need
 
 ## What was added after the course project
 
-The last section of the notebook: first-add rates compared with chance, the reorder ranking limited to products with at least 1,000 orders, and the proposed test. The course's section labels were replaced with plain headings. Everything else is the project as submitted.
+The last section of the notebook: first-add rates compared with chance, the reorder ranking limited to products with at least 1,000 orders, and the proposed test. The course's section labels were replaced with plain headings. Everything else is the project as submitted. The charts use one common style, set in a cell after the imports. The numbers they show are unchanged. The bar colors now come from that style.
 
 ## Limits
 
